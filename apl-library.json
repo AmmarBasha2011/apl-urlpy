@@ -1,0 +1,20 @@
+{
+  "name": "urlpy",
+  "package": "urlpy",
+  "version": "1.0.0",
+  "title": "مكتبة urlpy — مكتبة urlpy للغة APL للغة APL",
+  "description": "مكتبة urlpy للغة APL. كلمات عربية للغة APL تلف حزمة urlpy.",
+  "entry": "urlpy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "urlpy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "urlpy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-urlpy"
+}
