@@ -3,7 +3,7 @@
  "package": "urlpy",
  "version": "1.0.0",
  "title": "مكتبة urlpy للغة APL",
- "description": "مكتبة urlpy للغة APL. كلمات عربية للغة APL تلف حزمة urlpy.",
+ "description": "تحليل الروابط وتوحيدها بأسماء عربية: المسارات والاستعلام.",
  "entry": "urlpy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
